@@ -32,7 +32,7 @@ Total: **148,879** lines of code across **997** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,513 · **Forks**: 2,677 · **Open issues**: 2,933 · **Contributors**: 166
+- **Stars**: 11,515 · **Forks**: 2,676 · **Open issues**: 2,933 · **Contributors**: 166
 
 ## Totals (cumulative)
 
@@ -42,31 +42,12 @@ Total: **148,879** lines of code across **997** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 30 | 3 | 18 | 24 |
-| last60d | 2026-09-30 | 0 | 3 | 40 | 4 | 34 | 26 |
-| 90d | 2026-08-31 | 0 | 3 | 48 | 5 | 42 | 27 |
-| last180d | 2026-06-02 | 0 | 6 | 68 | 12 | 77 | 68 |
-| 360d | 2025-12-04 | 0 | 27 | 91 | 73 | 186 | 394 |
-| last720d | 2024-12-09 | 0 | 66 | 96 | 191 | 228 | 810 |
-
-## Distribution status
-
-Reported by **232** distros on [repology.org](https://repology.org/project/mosquitto). **32** are ✅ on the latest upstream release, **180** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.1.2` | ⚠️ outdated |
-| Debian 14 | `2.1.2` | ⚠️ outdated |
-| Debian 13 | `2.0.21` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.22` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.0.18` | ⚠️ outdated |
-| Arch | `2.1.2` | ⚠️ outdated |
-| Homebrew | `2.1.4` | ✅ latest |
-| Fedora rawhide | `2.1.4` | ✅ latest |
-| Nix unstable | `2.1.4` | ✅ latest |
-| Void | `2.0.18` | ⚠️ outdated |
-| Alpine edge | `2.1.4` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 3 | 30 | 3 | 18 | 17 |
+| last60d | 2026-10-01 | 0 | 3 | 38 | 4 | 34 | 25 |
+| 90d | 2026-09-01 | 0 | 3 | 48 | 5 | 42 | 26 |
+| last180d | 2026-06-03 | 0 | 6 | 68 | 12 | 77 | 67 |
+| 360d | 2025-12-05 | 0 | 27 | 91 | 73 | 186 | 385 |
+| last720d | 2024-12-10 | 0 | 66 | 96 | 191 | 228 | 810 |
 
 ## Improve this data
 
@@ -77,4 +58,4 @@ Install metadata for mosquitto lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:20:14Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:10:24Z._

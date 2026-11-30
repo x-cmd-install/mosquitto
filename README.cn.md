@@ -32,7 +32,7 @@ x install mosquitto
 
 ## 流行度
 
-- **Star**: 11,513 · **Fork**: 2,677 · **开放 issue**: 2,933 · **贡献者**: 166
+- **Star**: 11,515 · **Fork**: 2,676 · **开放 issue**: 2,933 · **贡献者**: 166
 
 ## 累计统计
 
@@ -42,31 +42,12 @@ x install mosquitto
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 30 | 3 | 18 | 24 |
-| last60d | 2026-09-30 | 0 | 3 | 40 | 4 | 34 | 26 |
-| 90d | 2026-08-31 | 0 | 3 | 48 | 5 | 42 | 27 |
-| last180d | 2026-06-02 | 0 | 6 | 68 | 12 | 77 | 68 |
-| 360d | 2025-12-04 | 0 | 27 | 91 | 73 | 186 | 394 |
-| last720d | 2024-12-09 | 0 | 66 | 96 | 191 | 228 | 810 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/mosquitto) 上共有 **232** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**180** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.1.2` | ⚠️ outdated |
-| Debian 14 | `2.1.2` | ⚠️ outdated |
-| Debian 13 | `2.0.21` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.0.22` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.0.18` | ⚠️ outdated |
-| Arch | `2.1.2` | ⚠️ outdated |
-| Homebrew | `2.1.4` | ✅ latest |
-| Fedora rawhide | `2.1.4` | ✅ latest |
-| Nix unstable | `2.1.4` | ✅ latest |
-| Void | `2.0.18` | ⚠️ outdated |
-| Alpine edge | `2.1.4` | ✅ latest |
-| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
+| 30d | 2026-10-31 | 0 | 3 | 30 | 3 | 18 | 17 |
+| last60d | 2026-10-01 | 0 | 3 | 38 | 4 | 34 | 25 |
+| 90d | 2026-09-01 | 0 | 3 | 48 | 5 | 42 | 26 |
+| last180d | 2026-06-03 | 0 | 6 | 68 | 12 | 77 | 67 |
+| 360d | 2025-12-05 | 0 | 27 | 91 | 73 | 186 | 385 |
+| last720d | 2024-12-10 | 0 | 66 | 96 | 191 | 228 | 810 |
 
 ## 改进这些数据
 
@@ -77,4 +58,4 @@ mosquitto 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:20:14Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T10:10:25Z._
