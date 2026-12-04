@@ -32,22 +32,22 @@ Total: **148,879** lines of code across **997** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,525 · **Forks**: 2,678 · **Open issues**: 2,935 · **Contributors**: 166
+- **Stars**: 11,529 · **Forks**: 2,678 · **Open issues**: 2,935 · **Contributors**: 166
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 336 · **Open PRs**: 148 · **Closed issues**: 2120 · **Open issues**: 815 · **Commits**: 4910
+- **Releases**: 0 · **Merged PRs**: 336 · **Open PRs**: 149 · **Closed issues**: 2120 · **Open issues**: 815 · **Commits**: 4910
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 3 | 33 | 3 | 18 | 17 |
-| last60d | 2026-10-03 | 0 | 3 | 40 | 4 | 30 | 25 |
-| 90d | 2026-09-03 | 0 | 3 | 51 | 5 | 44 | 26 |
-| last180d | 2026-06-05 | 0 | 6 | 71 | 12 | 79 | 67 |
-| 360d | 2025-12-07 | 0 | 27 | 95 | 73 | 188 | 385 |
-| last720d | 2024-12-12 | 0 | 66 | 100 | 190 | 230 | 807 |
+| 30d | 2026-11-04 | 0 | 3 | 32 | 3 | 18 | 17 |
+| last60d | 2026-10-05 | 0 | 3 | 41 | 4 | 29 | 25 |
+| 90d | 2026-09-05 | 0 | 3 | 51 | 5 | 43 | 26 |
+| last180d | 2026-06-07 | 0 | 6 | 72 | 12 | 79 | 67 |
+| 360d | 2025-12-09 | 0 | 26 | 96 | 72 | 188 | 385 |
+| last720d | 2024-12-14 | 0 | 66 | 101 | 190 | 230 | 807 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for mosquitto lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:32:45Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:46:29Z._
