@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:32:15Z
+  collectedAt: 2026-12-04T02:46:04Z
 timeline:
   created: 2016-03-10
   lastCommit: 2026-11-19
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 11525
-  watcher: 271
+  star: 11529
+  watcher: 270
   fork: 2678
   release: 0
   contributor: 166
-  pullRequest: 902
+  pullRequest: 903
   issue: 2935
 language:
   C: 2753637
@@ -41,63 +41,63 @@ language:
 totalBytes: 5026473
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 3
-    openPR: 33
+    openPR: 32
     closedIssue: 3
     openIssue: 18
     commit: 17
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 3
-    openPR: 40
+    openPR: 41
     closedIssue: 4
-    openIssue: 30
+    openIssue: 29
     commit: 25
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 3
     openPR: 51
     closedIssue: 5
-    openIssue: 44
+    openIssue: 43
     commit: 26
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
     mergedPR: 6
-    openPR: 71
+    openPR: 72
     closedIssue: 12
     openIssue: 79
     commit: 67
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
-    mergedPR: 27
-    openPR: 95
-    closedIssue: 73
+    mergedPR: 26
+    openPR: 96
+    closedIssue: 72
     openIssue: 188
     commit: 385
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
     mergedPR: 66
-    openPR: 100
+    openPR: 101
     closedIssue: 190
     openIssue: 230
     commit: 807
 total:
   release: 0
   mergedPR: 336
-  openPR: 148
+  openPR: 149
   closedIssue: 2120
   openIssue: 815
   commit: 4910
 ---
 path: /home/runner/.x-repo/github.com/eclipse-mosquitto/mosquitto
-collectedAt: 2026-12-02T21:32:21Z
+collectedAt: 2026-12-04T02:46:08Z
 loc:
   C:
     code: 68083
