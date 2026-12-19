@@ -1,53 +1,3 @@
-- repo: conancenter
-  srcname: mosquitto
-  visiblename: mosquitto
-  version: 2.0.22
-  origversion: null
-  status: outdated
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: 2.1.2-3
-  status: outdated
-  summary: An Open Source MQTT Broker
-  licenses:
-    - LicenseRef-EDL-1.0
-    - EPL-2.0
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: 2.1.2-3
-  status: outdated
-  summary: An Open Source MQTT Broker
-  licenses:
-    - LicenseRef-EDL-1.0
-    - EPL-2.0
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: 2.1.2-3
-  status: outdated
-  summary: An Open Source MQTT Broker
-  licenses:
-    - LicenseRef-EDL-1.0
-    - EPL-2.0
-- repo: haikuports_master
-  srcname: app-misc/mosquitto
-  visiblename: app-misc/mosquitto
-  version: 2.0.20
-  origversion: null
-  status: outdated
-  categories:
-    - app-misc
 - repo: homebrew
   srcname: mosquitto
   visiblename: mosquitto
@@ -55,624 +5,6 @@
   origversion: null
   status: newest
   summary: Message broker implementing the MQTT protocol
-- repo: aur
-  srcname: mosquitto-git
-  binname: mosquitto-git
-  visiblename: mosquitto-git
-  version: r4725.b3b4d77e
-  origversion: r4725.b3b4d77e-2
-  status: rolling
-  summary: An open source MQTT broker
-  maintainers:
-    - east_arctica@aur
-  licenses:
-    - EPL
-- repo: artix
-  subrepo: world
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: 2.1.2-3
-  status: outdated
-  summary: An Open Source MQTT Broker
-  licenses:
-    - LicenseRef-EDL-1.0
-    - EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs
-  visiblename: mosquitto-libs
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs++
-  visiblename: mosquitto-libs++
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: C++ wrapper for libmosquitto
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_21
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-openrc
-  visiblename: mosquitto-openrc
-  version: 2.0.20
-  origversion: 2.0.20-r0
-  status: outdated
-  summary: open source MQTT broker (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs
-  visiblename: mosquitto-libs
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs++
-  visiblename: mosquitto-libs++
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: C++ wrapper for libmosquitto
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_22
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-openrc
-  visiblename: mosquitto-openrc
-  version: 2.0.21
-  origversion: 2.0.21-r0
-  status: outdated
-  summary: open source MQTT broker (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs
-  visiblename: mosquitto-libs
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs++
-  visiblename: mosquitto-libs++
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: C++ wrapper for libmosquitto
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_23
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-openrc
-  visiblename: mosquitto-openrc
-  version: 2.0.22
-  origversion: 2.0.22-r0
-  status: outdated
-  summary: open source MQTT broker (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs
-  visiblename: mosquitto-libs
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs++
-  visiblename: mosquitto-libs++
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: C++ wrapper for libmosquitto
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_24
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-openrc
-  visiblename: mosquitto-openrc
-  version: 2.1.2
-  origversion: 2.1.2-r1
-  status: outdated
-  summary: open source MQTT broker (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: xrepo
-  srcname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.2
-  origversion: null
-  status: outdated
-  summary: Eclipse Mosquitto - An open source MQTT broker
-  licenses:
-    - EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs
-  visiblename: mosquitto-libs
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (libraries)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-libs++
-  visiblename: mosquitto-libs++
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: C++ wrapper for libmosquitto
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_3_25
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-openrc
-  visiblename: mosquitto-openrc
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (OpenRC init scripts)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto
-  visiblename: mosquitto
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-clients
-  visiblename: mosquitto-clients
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: Mosquitto command line MQTT clients
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dbg
-  visiblename: mosquitto-dbg
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (debug symbols)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-dev
-  visiblename: mosquitto-dev
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
-- repo: alpine_edge
-  subrepo: main
-  srcname: mosquitto
-  binname: mosquitto-doc
-  visiblename: mosquitto-doc
-  version: 2.1.4
-  origversion: 2.1.4-r0
-  status: newest
-  summary: open source MQTT broker (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - EPL-1.0 OR EPL-2.0
 - repo: artix_testing
   subrepo: world-gremlins
   srcname: mosquitto
@@ -685,6 +17,633 @@
   licenses:
     - LicenseRef-EDL-1.0
     - EPL-2.0
+- repo: conancenter
+  srcname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.22
+  origversion: null
+  status: outdated
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs
+  visiblename: mosquitto-libs
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.2
+  origversion: 2.1.2-3
+  status: outdated
+  summary: An Open Source MQTT Broker
+  licenses:
+    - LicenseRef-EDL-1.0
+    - EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs++
+  visiblename: mosquitto-libs++
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: C++ wrapper for libmosquitto
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_21
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-openrc
+  visiblename: mosquitto-openrc
+  version: 2.0.20
+  origversion: 2.0.20-r0
+  status: outdated
+  summary: open source MQTT broker (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs
+  visiblename: mosquitto-libs
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs++
+  visiblename: mosquitto-libs++
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: C++ wrapper for libmosquitto
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_22
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-openrc
+  visiblename: mosquitto-openrc
+  version: 2.0.21
+  origversion: 2.0.21-r0
+  status: outdated
+  summary: open source MQTT broker (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.2
+  origversion: 2.1.2-3
+  status: outdated
+  summary: An Open Source MQTT Broker
+  licenses:
+    - LicenseRef-EDL-1.0
+    - EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs
+  visiblename: mosquitto-libs
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs++
+  visiblename: mosquitto-libs++
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: C++ wrapper for libmosquitto
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_23
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-openrc
+  visiblename: mosquitto-openrc
+  version: 2.0.22
+  origversion: 2.0.22-r0
+  status: outdated
+  summary: open source MQTT broker (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.2
+  origversion: 2.1.2-3
+  status: outdated
+  summary: An Open Source MQTT Broker
+  licenses:
+    - LicenseRef-EDL-1.0
+    - EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs
+  visiblename: mosquitto-libs
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs++
+  visiblename: mosquitto-libs++
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: C++ wrapper for libmosquitto
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_24
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-openrc
+  visiblename: mosquitto-openrc
+  version: 2.1.2
+  origversion: 2.1.2-r1
+  status: outdated
+  summary: open source MQTT broker (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs
+  visiblename: mosquitto-libs
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (libraries)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-libs++
+  visiblename: mosquitto-libs++
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: C++ wrapper for libmosquitto
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_3_25
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-openrc
+  visiblename: mosquitto-openrc
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (OpenRC init scripts)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-clients
+  visiblename: mosquitto-clients
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: Mosquitto command line MQTT clients
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dbg
+  visiblename: mosquitto-dbg
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (debug symbols)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-dev
+  visiblename: mosquitto-dev
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
+- repo: alpine_edge
+  subrepo: main
+  srcname: mosquitto
+  binname: mosquitto-doc
+  visiblename: mosquitto-doc
+  version: 2.1.4
+  origversion: 2.1.4-r0
+  status: newest
+  summary: open source MQTT broker (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - EPL-1.0 OR EPL-2.0
 - repo: alpine_edge
   subrepo: main
   srcname: mosquitto
@@ -803,6 +762,30 @@
   version: 2.1.4
   origversion: 2.1.4-1
   status: newest
+  summary: An Open Source MQTT Broker
+  licenses:
+    - LicenseRef-EDL-1.0
+    - EPL-2.0
+- repo: aur
+  srcname: mosquitto-git
+  binname: mosquitto-git
+  visiblename: mosquitto-git
+  version: r4725.b3b4d77e
+  origversion: r4725.b3b4d77e-2
+  status: rolling
+  summary: An open source MQTT broker
+  maintainers:
+    - east_arctica@aur
+  licenses:
+    - EPL
+- repo: artix
+  subrepo: world
+  srcname: mosquitto
+  binname: mosquitto
+  visiblename: mosquitto
+  version: 2.1.2
+  origversion: 2.1.2-3
+  status: outdated
   summary: An Open Source MQTT Broker
   licenses:
     - LicenseRef-EDL-1.0
@@ -973,9 +956,9 @@
   subrepo: net
   srcname: net/mosquitto
   visiblename: net/mosquitto
-  version: 2.1.2
+  version: 2.1.4
   origversion: null
-  status: outdated
+  status: newest
   summary: Message broker that implements the MQTT protocol versions 5.0, 3.1.1 and 3.1
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -999,21 +982,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-devel
-  visiblename: mosquitto
-  version: 2.0.19
-  origversion: 2.0.19-1.fc41
-  status: legacy
-  summary: Open Source MQTT v5/v3.1.x Broker
-  licenses:
-    - EPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: mosquitto
   binnames:
@@ -1028,15 +996,15 @@
     - EPL-2.0
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: mosquitto
   binnames:
     - mosquitto
     - mosquitto-devel
   visiblename: mosquitto
-  version: 2.0.21
-  origversion: 2.0.21-1.fc42
+  version: 2.0.19
+  origversion: 2.0.19-1.fc41
   status: legacy
   summary: Open Source MQTT v5/v3.1.x Broker
   licenses:
@@ -1053,6 +1021,21 @@
   version: 2.0.22
   origversion: 2.0.22-1.fc42
   status: outdated
+  summary: Open Source MQTT v5/v3.1.x Broker
+  licenses:
+    - EPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-devel
+  visiblename: mosquitto
+  version: 2.0.21
+  origversion: 2.0.21-1.fc42
+  status: legacy
   summary: Open Source MQTT v5/v3.1.x Broker
   licenses:
     - EPL-2.0
@@ -1089,21 +1072,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: updates
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-devel
-  visiblename: mosquitto
-  version: 2.1.4
-  origversion: 2.1.4-1.fc44
-  status: newest
-  summary: Open Source MQTT v5/v3.1.x Broker
-  licenses:
-    - EPL-2.0
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: release
   srcname: mosquitto
   binnames:
@@ -1113,6 +1081,21 @@
   version: 2.1.2
   origversion: 2.1.2-1.fc44
   status: legacy
+  summary: Open Source MQTT v5/v3.1.x Broker
+  licenses:
+    - EPL-2.0
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-devel
+  visiblename: mosquitto
+  version: 2.1.4
+  origversion: 2.1.4-1.fc44
+  status: newest
   summary: Open Source MQTT v5/v3.1.x Broker
   licenses:
     - EPL-2.0
@@ -1235,6 +1218,14 @@
   origversion: null
   status: outdated
   summary: Message broker
+- repo: haikuports_master
+  srcname: app-misc/mosquitto
+  visiblename: app-misc/mosquitto
+  version: 2.0.20
+  origversion: null
+  status: outdated
+  categories:
+    - app-misc
 - repo: kali_rolling
   subrepo: main
   srcname: mosquitto
@@ -1388,7 +1379,7 @@
   binname: mosquitto
   visiblename: mosquitto
   version: 2.1.4
-  origversion: 2.1.4-1
+  origversion: 2.1.4-2
   status: newest
   summary: An Open Source MQTT Broker
   licenses:
@@ -1508,21 +1499,6 @@
   summary: Eclipse Mosquitto - An open source MQTT broker
   categories:
     - Applications/Internet
-- repo: yacp
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - libmosquitto1
-    - libmosquitto-devel
-    - libmosquittopp1
-    - libmosquittopp-devel
-  visiblename: mosquitto
-  version: 2.1.4
-  origversion: null
-  status: newest
-  summary: Open source MQTT broker
-  categories:
-    - Net
 - repo: openmamba
   subrepo: base
   srcname: mosquitto
@@ -1635,7 +1611,7 @@
   binname: libmosquitto-nossl
   visiblename: libmosquitto-nossl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1647,7 +1623,7 @@
   binname: libmosquitto-ssl
   visiblename: libmosquitto-ssl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1659,7 +1635,7 @@
   binname: libmosquittopp
   visiblename: libmosquittopp
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - fallback-mnt-openwrt@repology
@@ -1671,7 +1647,7 @@
   binname: mosquitto-client-nossl
   visiblename: mosquitto-client-nossl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1683,7 +1659,7 @@
   binname: mosquitto-client-ssl
   visiblename: mosquitto-client-ssl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1695,7 +1671,7 @@
   binname: mosquitto-nossl
   visiblename: mosquitto-nossl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1707,7 +1683,7 @@
   binname: mosquitto-ssl
   visiblename: mosquitto-ssl
   version: 2.0.23
-  origversion: 2.0.23-r1
+  origversion: 2.0.23-r2
   status: outdated
   maintainers:
     - karlp@etactica.com
@@ -1796,9 +1772,17 @@
 - repo: pld
   srcname: mosquitto
   visiblename: mosquitto
-  version: 2.0.22
-  origversion: 2.0.22-1
+  version: 2.1.4
+  origversion: 2.1.4-2
+  status: newest
+- repo: ptxdist
+  srcname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.23
+  origversion: null
   status: outdated
+  licenses:
+    - EPL-2.0 OR BSD-3-Clause
 - repo: pureos_landing
   subrepo: landing/main
   srcname: mosquitto
@@ -2113,13 +2097,27 @@
 - repo: xrepo
   srcname: mosquitto
   visiblename: mosquitto
-  version: 2.0.18
+  version: 2.1.2
   origversion: null
-  status: legacy
+  status: outdated
   summary: Eclipse Mosquitto - An open source MQTT broker
   licenses:
     - EPL-2.0
-  vulnerable: true
+- repo: yacp
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - libmosquitto1
+    - libmosquitto-devel
+    - libmosquittopp1
+    - libmosquittopp-devel
+  visiblename: mosquitto
+  version: 2.1.4
+  origversion: null
+  status: newest
+  summary: Open source MQTT broker
+  categories:
+    - Net
 - repo: adelie_current
   subrepo: user
   srcname: mosquitto
@@ -2575,6 +2573,19 @@
   categories:
     - Development/C++
   vulnerable: true
+- repo: openwrt_23_05_x86_64
+  subrepo: packages
+  srcname: feeds/packages/net/mosquitto
+  binname: libmosquitto-nossl
+  visiblename: libmosquitto-nossl
+  version: 2.0.18
+  origversion: 2.0.18-2
+  status: outdated
+  maintainers:
+    - karlp@etactica.com
+  categories:
+    - libs
+  vulnerable: true
 - repo: apertis_v2023
   subrepo: v2023/target
   srcname: mosquitto
@@ -2637,26 +2648,6 @@
   status: legacy
   vulnerable: true
 - repo: debian_11
-  subrepo: bullseye-security/main
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-dev
-    - libmosquitto1
-    - libmosquitto-dev
-    - libmosquittopp1
-    - libmosquittopp-dev
-    - mosquitto-clients
-  visiblename: mosquitto
-  version: 2.0.11
-  origversion: 2.0.11-1+deb11u2
-  status: outdated
-  maintainers:
-    - roger@atchoo.org
-  categories:
-    - net
-  vulnerable: true
-- repo: debian_11
   subrepo: bullseye/main
   srcname: mosquitto
   binnames:
@@ -2676,8 +2667,8 @@
   categories:
     - net
   vulnerable: true
-- repo: debian_12
-  subrepo: bookworm-security/main
+- repo: debian_11
+  subrepo: bullseye-security/main
   srcname: mosquitto
   binnames:
     - mosquitto
@@ -2689,7 +2680,7 @@
     - mosquitto-clients
   visiblename: mosquitto
   version: 2.0.11
-  origversion: 2.0.11-1.2+deb12u1
+  origversion: 2.0.11-1+deb11u2
   status: outdated
   maintainers:
     - roger@atchoo.org
@@ -2710,6 +2701,26 @@
   visiblename: mosquitto
   version: 2.0.11
   origversion: 2.0.11-1.2+deb12u2
+  status: outdated
+  maintainers:
+    - roger@atchoo.org
+  categories:
+    - net
+  vulnerable: true
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-dev
+    - libmosquitto1
+    - libmosquitto-dev
+    - libmosquittopp1
+    - libmosquittopp-dev
+    - mosquitto-clients
+  visiblename: mosquitto
+  version: 2.0.11
+  origversion: 2.0.11-1.2+deb12u1
   status: outdated
   maintainers:
     - roger@atchoo.org
@@ -2875,19 +2886,6 @@
 - repo: openwrt_23_05_x86_64
   subrepo: packages
   srcname: feeds/packages/net/mosquitto
-  binname: libmosquitto-nossl
-  visiblename: libmosquitto-nossl
-  version: 2.0.18
-  origversion: 2.0.18-2
-  status: outdated
-  maintainers:
-    - karlp@etactica.com
-  categories:
-    - libs
-  vulnerable: true
-- repo: openwrt_23_05_x86_64
-  subrepo: packages
-  srcname: feeds/packages/net/mosquitto
   binname: libmosquitto-ssl
   visiblename: libmosquitto-ssl
   version: 2.0.18
@@ -2964,26 +2962,6 @@
     - net
   vulnerable: true
 - repo: pardus_21
-  subrepo: main
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-dev
-    - libmosquitto1
-    - libmosquitto-dev
-    - libmosquittopp1
-    - libmosquittopp-dev
-    - mosquitto-clients
-  visiblename: mosquitto
-  version: 2.0.11
-  origversion: 2.0.11-1+deb11u1
-  status: outdated
-  maintainers:
-    - roger@atchoo.org
-  categories:
-    - net
-  vulnerable: true
-- repo: pardus_21
   subrepo: updates/main
   srcname: mosquitto
   binnames:
@@ -3003,6 +2981,26 @@
   categories:
     - net
   vulnerable: true
+- repo: pardus_21
+  subrepo: main
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-dev
+    - libmosquitto1
+    - libmosquitto-dev
+    - libmosquittopp1
+    - libmosquittopp-dev
+    - mosquitto-clients
+  visiblename: mosquitto
+  version: 2.0.11
+  origversion: 2.0.11-1+deb11u1
+  status: outdated
+  maintainers:
+    - roger@atchoo.org
+  categories:
+    - net
+  vulnerable: true
 - repo: pclinuxos
   srcname: mosquitto
   visiblename: mosquitto
@@ -3012,15 +3010,6 @@
   summary: An Open Source MQTT v3.1/v3.1.1 Broker
   categories:
     - System/Libraries
-  vulnerable: true
-- repo: ptxdist
-  srcname: mosquitto
-  visiblename: mosquitto
-  version: 2.0.14
-  origversion: null
-  status: outdated
-  licenses:
-    - EPL-2.0 OR BSD-3-Clause
   vulnerable: true
 - repo: pureos_byzantium
   subrepo: byzantium/main
@@ -3160,29 +3149,6 @@
     - universe/net
   vulnerable: true
 - repo: ubuntu_18_04
-  subrepo: bionic/universe
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-dev
-    - libmosquitto1
-    - libmosquitto-dev
-    - libmosquittopp1
-    - libmosquittopp-dev
-    - mosquitto-clients
-    - mosquitto-dbg
-    - libmosquitto1-dbg
-    - libmosquittopp1-dbg
-  visiblename: mosquitto
-  version: 1.4.15
-  origversion: 1.4.15-2
-  status: outdated
-  maintainers:
-    - roger@atchoo.org
-  categories:
-    - universe/net
-  vulnerable: true
-- repo: ubuntu_18_04
   subrepo: bionic-updates/universe
   srcname: mosquitto
   binnames:
@@ -3202,6 +3168,29 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/net
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-dev
+    - libmosquitto1
+    - libmosquitto-dev
+    - libmosquittopp1
+    - libmosquittopp-dev
+    - mosquitto-clients
+    - mosquitto-dbg
+    - libmosquitto1-dbg
+    - libmosquittopp1-dbg
+  visiblename: mosquitto
+  version: 1.4.15
+  origversion: 1.4.15-2
+  status: outdated
+  maintainers:
+    - roger@atchoo.org
   categories:
     - universe/net
   vulnerable: true
@@ -3226,26 +3215,6 @@
     - universe/net
   vulnerable: true
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/universe
-  srcname: mosquitto
-  binnames:
-    - mosquitto
-    - mosquitto-dev
-    - libmosquitto1
-    - libmosquitto-dev
-    - libmosquittopp1
-    - libmosquittopp-dev
-    - mosquitto-clients
-  visiblename: mosquitto
-  version: 2.0.11
-  origversion: 2.0.11-1ubuntu1.2
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - universe/net
-  vulnerable: true
-- repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: mosquitto
   binnames:
@@ -3259,6 +3228,26 @@
   visiblename: mosquitto
   version: 2.0.11
   origversion: 2.0.11-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/net
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/universe
+  srcname: mosquitto
+  binnames:
+    - mosquitto
+    - mosquitto-dev
+    - libmosquitto1
+    - libmosquitto-dev
+    - libmosquittopp1
+    - libmosquittopp-dev
+    - mosquitto-clients
+  visiblename: mosquitto
+  version: 2.0.11
+  origversion: 2.0.11-1ubuntu1.2
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -3381,6 +3370,16 @@
   srcname: mosquitto
   visiblename: mosquitto
   version: 2.0.15
+  origversion: null
+  status: legacy
+  summary: Eclipse Mosquitto - An open source MQTT broker
+  licenses:
+    - EPL-2.0
+  vulnerable: true
+- repo: xrepo
+  srcname: mosquitto
+  visiblename: mosquitto
+  version: 2.0.18
   origversion: null
   status: legacy
   summary: Eclipse Mosquitto - An open source MQTT broker
