@@ -32,22 +32,41 @@ Total: **148,954** lines of code across **998** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,605 · **Forks**: 2,700 · **Open issues**: 2,973 · **Contributors**: 165
+- **Stars**: 11,613 · **Forks**: 2,700 · **Open issues**: 2,974 · **Contributors**: 165
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 336 · **Open PRs**: 172 · **Closed issues**: 2169 · **Open issues**: 804 · **Commits**: 4923
+- **Releases**: 0 · **Merged PRs**: 336 · **Open PRs**: 173 · **Closed issues**: 2169 · **Open issues**: 805 · **Commits**: 4923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 32 | 3 | 37 | 4 |
-| last60d | 2026-10-29 | 0 | 3 | 62 | 7 | 54 | 36 |
-| 90d | 2026-09-29 | 0 | 3 | 71 | 9 | 70 | 38 |
-| last180d | 2026-07-01 | 0 | 5 | 95 | 10 | 105 | 53 |
-| 360d | 2026-01-02 | 0 | 25 | 121 | 82 | 213 | 378 |
-| last720d | 2025-01-07 | 0 | 65 | 125 | 195 | 256 | 818 |
+| 30d | 2026-11-29 | 0 | 0 | 33 | 3 | 38 | 4 |
+| last60d | 2026-10-30 | 0 | 3 | 63 | 7 | 55 | 36 |
+| 90d | 2026-09-30 | 0 | 3 | 72 | 8 | 71 | 38 |
+| last180d | 2026-07-02 | 0 | 5 | 96 | 10 | 106 | 53 |
+| 360d | 2026-01-03 | 0 | 25 | 122 | 82 | 214 | 378 |
+| last720d | 2025-01-08 | 0 | 65 | 126 | 195 | 257 | 818 |
+
+## Distribution status
+
+Reported by **231** distros on [repology.org](https://repology.org/project/mosquitto). **50** are ✅ on the latest upstream release, **160** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.1.4` | ✅ latest |
+| Debian 14 | `2.1.4` | ✅ latest |
+| Debian 13 | `2.0.21` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.0.22` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.0.18` | ⚠️ outdated |
+| Arch | `2.1.4` | ✅ latest |
+| Homebrew | `2.1.4` | ✅ latest |
+| Fedora rawhide | `2.1.4` | ✅ latest |
+| Nix unstable | `2.1.4` | ✅ latest |
+| Void | `2.0.18` | ⚠️ outdated |
+| Alpine edge | `2.1.4` | ✅ latest |
+| openSUSE Tumbleweed | `2.0.23` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -58,4 +77,4 @@ Install metadata for mosquitto lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:10:08Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:00:32Z._
